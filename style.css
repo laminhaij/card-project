@@ -1,0 +1,351 @@
+/*CSS reseting */
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color:#222;
+    background-color: #ffffff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background-color: #e65e04;
+}
+
+
+.logo {
+    color: #ffffff;
+    font-size: large;
+}
+
+nav ul{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero{
+    padding: 56px 32px;
+    text-align: center;
+    color: #ffffff;
+    background-image: none;
+}
+
+/*HERO SECTION */
+.hero {
+    height: 250px;
+    background:url("stradium.jpeg2");
+}
+.hero p {
+max-width: 620px;
+margin: 0 auto;
+}
+
+.button{
+    display: inline-block;
+    margin-top: 28px;
+    padding: 10px 26px;
+    background-color: #ff002b;
+    border-radius: 24px;
+    color: #010c01dc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 64px 32px;
+}
+
+section h2 {
+    text-align: center;
+    font-weight: 28px;
+    margin-bottom: 32px;
+}
+
+.boxes {
+    display: flex;
+    gap: 24px;
+
+    
+}
+
+.box {
+    flex: 1;
+    padding: 24px;
+    border-radius: 12px;
+    background-color: #f0fdfa;
+}
+
+.box h3 {
+font-weight: 18px;
+margin-bottom: 12px;
+}
+
+section h1 {
+    text-align: center;
+}
+
+.split {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.image {
+    width: 300px;
+    height: auto;
+}
+
+
+.text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero {
+    background-image: url(stradium.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.score {
+    background-color: #dba683;
+}
+
+.but1 {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 4px 12px;
+    background-color: #e65e04;
+    border-radius: 13px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+.footer {
+    display: flex;
+    gap: 150px;
+    background-color: #292929;
+    color: #ffffff;
+    padding: 20px 10px;
+    list-style: none;
+    text-decoration: none;
+}
+.footer ul li a {
+    text-decoration: none;
+}
+
+footer ul {
+    
+    gap: 30px;
+    list-style: none;
+    
+} 
+
+footer ul a {
+    color: #dacbcb;
+}
+
+footer p {
+    color: #dacbcb;
+}
+
+.lamin ul li {
+    color: #dacbcb;
+}
+
+.box {
+    background-color: #ffffff;
+}
+ 
+.copyright {
+    background-color: #292929;
+    text-align: center;
+    border-top: 2px solid gray;
+    color: #dacbcb;
+    padding: 15px 0px;
+}
+
+
+
+/* Starting the styles for team */
+
+.hero-1 {
+    background-color: #f3904e;
+    text-align: center;
+
+}
+.part {
+    background-color:#e65e04;
+}
+
+.the {
+     text-align: center;
+     color: rgb(61, 60, 60);
+     margin-top: 0px;
+     margin-bottom: 20px;
+     
+     
+    
+}
+
+.cards {
+    display: flex;
+    gap: 250px;
+}
+
+.card {
+    flex: 1;
+    border-radius: 12px;
+    background-color: #f0fdfa;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 2px 6px;
+    font-family: sans-serif;
+}
+.put {
+    padding: 25px;
+    text-align: center;
+    color: #e65e04;
+    font-weight: bold;
+    background-color: #f7d2b9;
+    font-size: larger;
+    
+}
+
+.team-card-content {
+    background-color: white;
+    padding: 20px;
+}
+
+.ous {
+    background-color: #dba683;
+}
+
+.cup {
+    color: #e65e04;
+    font-size: large;
+}
+/* ending the style for team*/
+
+/* starting the style for fixture */
+.ka {
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: sans-serif;
+    flex: 1px;
+    border-radius: 12px;
+    background-color: #f0fdfa;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 2px 6px;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+    border: none;
+}
+
+th {
+    background-color: #e65e04;
+    font-weight: bold;
+}
+
+.muh {
+    background-color: #f59b60;
+    color: #000000;
+}
+
+.ha {
+    background-color: #ffffff;
+    color:#000000 ;
+}
+.sat {
+    background-color:#f3904e ;
+}
+/* ending the style for fixture */
+
+
+/* staring the style for register */
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #b8c2d1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: #e65e04 ;
+    color: white;
+    font-weight: bold;
+}
+
+.keep {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: center;
+}
+ 
+
+.we ul {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.we {
+    background-color: #f3904e;
+}
+
+form {
+    justify-content: center;
+    margin-top: 40px;
+    width: 50%;
+    max-width: 500px;
+    margin: 0 auto;
+    border: 1px solid #dba683;
+    padding: 20px;
+    border-radius: 12px;
+}
+/* ending the style for register*/
+
